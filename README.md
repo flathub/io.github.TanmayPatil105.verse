@@ -25,7 +25,3 @@ flatpak run io.github.TanmayPatil105.verse
 git clone git@github.com:flathub/io.github.TanmayPatil105.verse.git
 flatpak run org.flatpak.Builder build-dir --user --ccache --force-clean --install io.github.TanmayPatil105.verse.json
 ```
-
----
-
-**Technologies**: GNOME, GTK4, Libadwaita, Python
